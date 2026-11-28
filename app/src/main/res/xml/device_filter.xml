@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Qualcomm HS-USB QDLoader 9008 (EDL) : VID 0x05C6 / PID 0x9008 -->
+    <usb-device vendor-id="1478" product-id="36872" />
+    <!-- Qualcomm HS-USB Sahara memory debug (ramdump) : VID 0x05C6 / PID 0x900E -->
+    <usb-device vendor-id="1478" product-id="36878" />
+</resources>
